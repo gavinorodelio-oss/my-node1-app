@@ -12,7 +12,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 COPY package*.json ./
 RUN npm install --omit=dev --no-audit --no-fund
 
-# Stage 2: Production runner
+# Stage 2: Production image
 FROM node:20-slim AS runner
 
 WORKDIR /app
